@@ -9,6 +9,12 @@ filegroup(
 )
 
 filegroup(
+    name = "aarch64-termux",
+    srcs = glob(["aarch64-termux/**"]),
+    visibility = ["//visibility:public"],
+)
+
+filegroup(
     name = "linux-x86-libs",
     srcs = _SHARED_LIBS,
     visibility = ["//visibility:public"],
